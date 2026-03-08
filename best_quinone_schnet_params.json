@@ -1,0 +1,46 @@
+{
+  "n_atom_basis": 128,
+  "n_interactions": 2,
+  "n_rbf": 24,
+  "cutoff": 5.5526798896001015,
+  "lr": 0.00021137059440645722,
+  "batch_size": 12,
+  "dropout": 0.05545633665765811,
+  "patience": 20,
+  "max_epochs": 85,
+  "best_val_rmse": 0.029592906876764732,
+  "optimization_date": "2026-03-06 04:43:21",
+  "total_trials": 30,
+  "train_idx": [
+    15,
+    16,
+    19,
+    20,
+    9,
+    7,
+    17,
+    24,
+    6,
+    10,
+    3,
+    0,
+    21,
+    18,
+    12,
+    5,
+    11,
+    14,
+    23
+  ],
+  "val_idx": [
+    2,
+    4,
+    22
+  ],
+  "test_idx": [
+    1,
+    13,
+    8
+  ],
+  "db_path": "quinone_schnet.db"
+}

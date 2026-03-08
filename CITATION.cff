@@ -1,0 +1,148 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or dataset in your research, please cite it
+  using the metadata below and also cite the original data sources listed
+  in the README.
+
+title: >-
+  Quinone GNN: Graph Neural Networks for HOMO-LUMO Gap Prediction
+  of Quinone Derivatives
+
+authors:
+  - alias: Bib569
+    given-names: ""
+    family-names: ""
+
+version: "1.0.0"
+date-released: "2026-03-08"
+license: MIT
+url: "https://github.com/Bib569/quinone-gnn"
+repository-code: "https://github.com/Bib569/quinone-gnn"
+
+abstract: >-
+  A fully reproducible training pipeline for SchNet (3-D geometry-aware)
+  and DMPNN (2-D message-passing) graph neural networks retrained on 25
+  quinone derivatives with DFT B3LYP/6-31G* HOMO-LUMO gap labels.
+  Includes automated hyperparameter optimisation via Optuna (TPE sampler,
+  MedianPruner, 30 trials), stratified 5-fold cross-validation for
+  statistically robust evaluation, and publication-quality figures.
+  SchNet achieves a pooled 5-fold CV test RMSE of 0.1434 eV (R2 = 0.9065),
+  outperforming DMPNN (pooled RMSE = 0.2135 eV, R2 = 0.7927).
+
+keywords:
+  - graph neural networks
+  - SchNet
+  - DMPNN
+  - message passing neural networks
+  - HOMO-LUMO gap
+  - quinone
+  - quantum chemistry
+  - DFT
+  - molecular property prediction
+  - hyperparameter optimization
+  - Optuna
+  - cross-validation
+  - cheminformatics
+  - machine learning interatomic potentials
+  - redox-active molecules
+
+references:
+  - type: article
+    title: >-
+      SchNet: A continuous-filter convolutional neural network for
+      modeling quantum interactions
+    authors:
+      - family-names: Schütt
+        given-names: Kristof T
+      - family-names: Kindermans
+        given-names: Pieter-Jan
+      - family-names: Sauceda
+        given-names: Huziel E
+      - family-names: Chmiela
+        given-names: Stefan
+      - family-names: Tkatchenko
+        given-names: Alexandre
+      - family-names: Müller
+        given-names: Klaus-Robert
+    year: 2017
+    journal: Advances in Neural Information Processing Systems
+    volume: 30
+
+  - type: article
+    title: >-
+      Analyzing Learned Molecular Representations for Property Prediction
+    authors:
+      - family-names: Yang
+        given-names: Kevin
+      - family-names: Swanson
+        given-names: Kyle
+      - family-names: Jin
+        given-names: Wengong
+      - family-names: Coley
+        given-names: Connor
+    year: 2019
+    journal: Journal of Chemical Information and Modeling
+    volume: 59
+    issue: 8
+    pages: 3370-3388
+    doi: 10.1021/acs.jcim.9b00237
+
+  - type: article
+    title: >-
+      Computational design of molecules for an all-quinone redox flow battery
+    authors:
+      - family-names: Er
+        given-names: Süleyman
+      - family-names: de Wijs
+        given-names: Gilles A
+      - family-names: Brocks
+        given-names: Geert
+    year: 2015
+    journal: Chemical Science
+    volume: 6
+    issue: 2
+    pages: 885-893
+    doi: 10.1039/C4SC03030C
+
+  - type: article
+    title: >-
+      A metal-free organic-inorganic aqueous flow battery
+    authors:
+      - family-names: Huskinson
+        given-names: Brian
+      - family-names: Marshak
+        given-names: Michael P
+      - family-names: Suh
+        given-names: Changwon
+      - family-names: Er
+        given-names: Süleyman
+      - family-names: Aziz
+        given-names: Michael J
+    year: 2014
+    journal: Nature
+    volume: 505
+    issue: 7482
+    pages: 195-198
+    doi: 10.1038/nature12909
+
+  - type: conference-paper
+    title: >-
+      Optuna: A Next-generation Hyperparameter Optimization Framework
+    authors:
+      - family-names: Akiba
+        given-names: Takuya
+      - family-names: Sano
+        given-names: Shotaro
+      - family-names: Yanase
+        given-names: Toshihiro
+      - family-names: Ohta
+        given-names: Tomohiro
+      - family-names: Koyama
+        given-names: Masanori
+    year: 2019
+    conference:
+      name: >-
+        Proceedings of the 25th ACM SIGKDD International Conference on
+        Knowledge Discovery and Data Mining
+    pages: 2623-2631
+    doi: 10.1145/3292500.3330701

@@ -1,0 +1,15 @@
+{
+  "node_out_feats": 66,
+  "edge_hidden_feats": 86,
+  "num_step_message_passing": 8,
+  "num_step_set2set": 5,
+  "num_layer_set2set": 1,
+  "dropout": 0.025423340114409457,
+  "lr": 8.569331925053983e-05,
+  "batch_size": 8,
+  "epochs": 92,
+  "patience": 12,
+  "random_state": 12,
+  "best_val_rmse": 0.06237810885110645,
+  "optimization_date": "2026-03-08 07:22:37"
+}

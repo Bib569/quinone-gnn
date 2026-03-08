@@ -1,0 +1,33 @@
+# Quinone GNN Workflow — Python Dependencies
+# Python >= 3.9 required
+
+# Core DL
+torch>=2.0.0
+torchmetrics>=0.11.0
+
+# SchNet
+schnetpack>=2.0.0
+ase>=3.22.0
+
+# DMPNN / graph
+dgl>=1.0.0
+dgllife>=0.3.2
+
+# Hyperparameter optimisation
+optuna>=3.0.0
+
+# Chemistry
+rdkit>=2023.3.1
+
+# ML utilities
+scikit-learn>=1.2.0
+scipy>=1.10.0
+
+# Data / plotting
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Notebooks
+jupyterlab>=4.0.0
