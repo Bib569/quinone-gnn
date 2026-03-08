@@ -516,7 +516,7 @@ The dataset (`quinone_dataset.csv`) aggregates values from published literature 
 
 <div align="center">
 
-**Developed for Task 3 GNN Retraining · DFT B3LYP/6-31G\* quinone benchmark · Stratified 5-fold CV**
+**Developed for Task 3: GNN Retraining · DFT B3LYP/6-31G\* quinone benchmark · Stratified 5-fold CV**
 
 *SchNet (3-D) outperforms DMPNN (2-D) on this dataset — geometry matters for frontier-orbital prediction.*
 
